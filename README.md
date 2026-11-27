@@ -4,7 +4,7 @@ Unity Gallery is a dedicated GTK 4/libadwaita application for photos and videos 
 
 ## Relationship to other Unity projects
 
-Gallery is maintained in the [Unity hub](https://github.com/MukhilDharan5/Unity). [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux) owns the daemon, authenticated transfers and temporary viewing lifecycle; [Unity Android](https://github.com/MukhilDharan5/Unity_Android) provides the phone's MediaStore listings and selected media. [Unity WellBeing](../Unity_WellBeing/README.md) is a separate desktop and Android application in the same hub. Use matching platform updates for Gallery's D-Bus and media operations.
+Gallery is an independent application in the [Unity project family](https://github.com/MukhilDharan5/Unity). [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux) owns the daemon, authenticated transfers and temporary viewing lifecycle; [Unity Android](https://github.com/MukhilDharan5/Unity_Android) provides the phone's MediaStore listings and selected media. [Unity WellBeing](https://github.com/MukhilDharan5/Unity_WellBeing) is a separate desktop and Android application. Use matching platform updates for Gallery's D-Bus and media operations.
 
 - Browsing requests lightweight pages of up to 60 item IDs, types and dates. Load more continues through accessible media. Photos and videos can be filtered separately.
 - Only thumbnails intersecting the viewport are requested, at most two at a time. Thumbnails have a 320-pixel/32 KiB protocol limit, a bounded memory cache, and no disk cache.
@@ -20,6 +20,8 @@ The phone remains the source. No gallery action deletes or moves phone media. Av
 Install Python 3, PyGObject, GTK 4.12 or newer, libadwaita 1.4 or newer, and GTK’s GStreamer video backend/codecs. Clipboard support uses `wl-clipboard` on Wayland or `xclip` on X11. On Fedora the main packages are `python3-gobject gtk4 libadwaita wl-clipboard` and the GTK/GStreamer media packages appropriate to your distribution.
 
 ```sh
+git clone https://github.com/MukhilDharan5/Unity_Gallery.git
+cd Unity_Gallery
 ./run.sh
 ./run.sh --device DEVICE_ID
 ```
