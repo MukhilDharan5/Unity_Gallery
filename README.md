@@ -2,6 +2,10 @@
 
 Unity Gallery is a dedicated GTK 4/libadwaita application for photos and videos on a paired Android phone. Unity handles pairing, permissions and encrypted transport; the gallery uses its public, owner-authorized D-Bus API.
 
+![Unity Gallery browsing a test media library](screenshots/gallery.png)
+
+The screenshot shows the native interface with an isolated test media library.
+
 ## Relationship to other Unity projects
 
 Gallery is an independent application in the [Unity project family](https://github.com/MukhilDharan5/Unity). [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux) owns the daemon, authenticated transfers and temporary viewing lifecycle; [Unity Android](https://github.com/MukhilDharan5/Unity_Android) provides the phone's MediaStore listings and selected media. [Unity WellBeing](https://github.com/MukhilDharan5/Unity_WellBeing) is a separate desktop and Android application. Use matching platform updates for Gallery's D-Bus and media operations.
